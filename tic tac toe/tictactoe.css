@@ -1,0 +1,65 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #D1EFB5;
+    text-align: center;
+}
+
+.container{
+    height: 70vh;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 20vmin;
+    width: 20vmin;
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    height: 90px;
+    width: 90px;
+    border-radius: 8px;
+    border: none;
+    font-size: 35px;
+    color: black; 
+    
+    background-color: white;
+}
+
+#reset{
+    border-radius: 7px;
+    border: none;
+    background-color: black;
+    color: white;
+    padding: 7px;
+}
+
+#ngame{
+    margin: 10px;
+    border-radius: 7px;
+    border: none;
+    background-color: white;
+    color: black;
+    padding: 7px;
+}
+
+#mes{
+    font-size: 29px;
+    color: darkgreen;
+}
+
+/* required for JS show/hide */
+.message-hide{
+    display: none;
+}
